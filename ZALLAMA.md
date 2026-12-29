@@ -11,8 +11,13 @@ backend.
   Upstream's git tag holds only the list of those pull requests, not the
   merged code: hence this branch.
 - Changes made here: this file only.
-- Licence: MIT, as upstream ([LICENSE](LICENSE)). The work is ggml-org's,
-  Unsloth's and their contributors'.
+- Licence: mixed. ggml-org's llama.cpp code is MIT ([LICENSE](LICENSE)); the
+  files Unsloth added (about 350, among them most of the fused CUDA kernels)
+  are AGPL-3.0-only ([licenses](licenses/README.md),
+  [text](licenses/LICENSE-Unsloth-AGPL-3.0)). A `llama-server` built from this
+  tree contains both: treat the binary as AGPL-3.0. Its source is this
+  repository at the release's tag. The work is ggml-org's, Unsloth's and
+  their contributors'.
 
 ## Measured
 
